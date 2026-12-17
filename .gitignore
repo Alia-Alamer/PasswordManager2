@@ -18,6 +18,9 @@ local.properties
 *.keystore
 keystore.properties
 
+# Gebaute Release-APK nicht ins Repo einchecken
+/app/release/
+
 # Kotlin / Gradle caches
 .kotlin/
 
